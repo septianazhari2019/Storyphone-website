@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Story Phone Tasik | Jual Beli HP Android & iPhone Baru dan Second di Tasikmalaya</title>
+<meta name="description" content="Story Phone Tasik menjual HP Android dan iPhone baru maupun second di Kota Tasikmalaya. Bergaransi, bisa tukar tambah, dan siap cek langsung ke toko.">
+<meta name="claude:search" content="Website toko HP Story Phone Tasik di Kota Tasikmalaya. Menjual HP Android dan iPhone baru serta second, katalog per brand, tukar tambah, dan kontak WhatsApp. Gaya tampilan hangat dengan warna kertas, hijau tua, dan kuning label harga.">
+<meta name="theme-color" content="#1F3A32">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #F6F2E9;
+    --paper-2: #EDE7DA;
+    --ink: #1B2A24;
+    --ink-soft: #55625C;
+    --green: #1F3A32;
+    --tag: #F2B21B;
+    --line: #D9D1BF;
+    --radius: 14px;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #101A16;
+      --paper-2: #17241F;
+      --ink: #F1EEE6;
+      --ink-soft: #A9B5AE;
+      --green: #2C5245;
+      --tag: #F2B21B;
+      --line: #2E3D37;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #101A16; --paper-2: #17241F; --ink: #F1EEE6; --ink-soft: #A9B5AE;
+    --green: #2C5245; --tag: #F2B21B; --line: #2E3D37; color-scheme: dark;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  [hidden] { display: none !important; }
+  html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+  body {
+    font-family: "Bricolage Grotesque", system-ui, -apple-system, "Segoe UI", sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.6;
+    font-size: 17px;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  img, svg { max-width: 100%; display: block; }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--tag); outline-offset: 3px; border-radius: 4px; }
+  .wrap { width: min(1120px, 92%); margin-inline: auto; }
+
+  /* Navigasi */
+  header.nav {
+    position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20;
+    background: color-mix(in srgb, var(--paper) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 68px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 800; font-size: 1.1rem; letter-spacing: -0.01em; }
+  .brand-mark { width: 34px; height: 34px; border-radius: 9px; background: var(--green); display: grid; place-items: center; color: var(--tag); font-weight: 800; }
+  .nav ul { display: flex; gap: 22px; list-style: none; }
+  .nav ul a { text-decoration: none; color: var(--ink-soft); font-weight: 600; font-size: 0.95rem; }
+  .nav ul a:hover { color: var(--ink); }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px; text-decoration: none;
+    background: var(--green); color: #fff; font-weight: 700;
+    padding: 12px 20px; border-radius: 999px; border: 0; cursor: pointer; font-size: 0.98rem;
+    font-family: inherit; transition: transform .15s ease, background .15s ease;
+  }
+  .btn:hover { background: #2a4d42; transform: translateY(-1px); }
+  .btn.ghost { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--ink); }
+  .btn.ghost:hover { background: var(--ink); color: var(--paper); }
+
+  /* Hero */
+  .hero { padding: 72px 0 64px; display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 56px; align-items: center; }
+  .hero h1 {
+    font-size: clamp(2.6rem, 6vw, 4.6rem);
+    line-height: 1.02; letter-spacing: -0.035em; font-weight: 800;
+    font-variation-settings: "opsz" 96;
+  }
+  .hero p.lead { margin-top: 22px; font-size: 1.15rem; color: var(--ink-soft); max-width: 36ch; }
+  .hero .actions { margin-top: 32px; display: flex; flex-wrap: wrap; gap: 12px; }
+  .hero-stats { margin-top: 44px; display: flex; gap: 36px; flex-wrap: wrap; }
+  .hero-stats strong { display: block; font-size: 1.6rem; font-weight: 800; letter-spacing: -0.02em; }
+  .hero-stats span { color: var(--ink-soft); font-size: 0.92rem; }
+
+  /* Kartu label harga */
+  .tagcard {
+    background: var(--tag); color: #1B1A12; border-radius: 22px; padding: 28px;
+    transform: rotate(-2deg); box-shadow: 0 30px 60px -30px rgba(27,42,36,.45);
+    position: relative;
+  }
+  .tagcard::before {
+    content: ""; position: absolute; top: 16px; left: 50%; translate: -50% 0;
+    width: 14px; height: 14px; border-radius: 50%; background: var(--paper);
+  }
+  .tagcard h2 { font-size: 1.6rem; font-weight: 800; margin-top: 26px; letter-spacing: -0.02em; }
+  .tagcard ul { list-style: none; margin-top: 16px; border-top: 2px dashed #1B1A1266; }
+  .tagcard li { display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 2px dashed #1B1A1233; font-weight: 600; }
+  .tagcard li em { font-style: normal; font-weight: 500; opacity: .75; font-size: .92rem; }
+
+  /* Bagian umum */
+  section { padding: 84px 0; }
+  .section-head { display: flex; justify-content: space-between; align-items: end; gap: 24px; flex-wrap: wrap; margin-bottom: 36px; }
+  .section-head h2 { font-size: clamp(1.9rem, 4vw, 2.7rem); letter-spacing: -0.03em; font-weight: 800; line-height: 1.1; max-width: 18ch; }
+  .section-head p { color: var(--ink-soft); max-width: 40ch; }
+
+  /* Pilihan brand */
+  .brands { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .brand-card {
+    background: var(--paper-2); border-radius: var(--radius); padding: 36px;
+    border: 1px solid var(--line); display: flex; flex-direction: column; gap: 14px;
+    min-height: 260px;
+  }
+  .brand-card h3 { font-size: 1.6rem; font-weight: 800; letter-spacing: -0.02em; }
+  .brand-card p { color: var(--ink-soft); }
+  .brand-card .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
+  .chip { background: var(--paper); border: 1px solid var(--line); padding: 6px 12px; border-radius: 999px; font-size: .88rem; font-weight: 600; }
+  .brand-card a { margin-top: 6px; font-weight: 700; color: var(--green); text-decoration: underline; text-underline-offset: 4px; }
+  :root[data-theme="dark"] .brand-card a, .brand-card a { color: var(--ink); }
+
+  /* Katalog */
+  .filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 24px; }
+  .filter {
+    font-family: inherit; font-weight: 700; font-size: .95rem; cursor: pointer;
+    background: transparent; color: var(--ink); border: 1.5px solid var(--line);
+    padding: 9px 18px; border-radius: 999px;
+  }
+  .filter[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .item {
+    background: var(--paper-2); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 22px; display: flex; flex-direction: column; gap: 12px;
+  }
+  .item .shot {
+    aspect-ratio: 4 / 3; border-radius: 10px; background: var(--paper);
+    display: grid; place-items: center; color: var(--ink-soft); font-size: .9rem; border: 1px dashed var(--line);
+  }
+  .item .meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .item h3 { font-size: 1.15rem; font-weight: 700; letter-spacing: -0.01em; }
+  .item .spec { color: var(--ink-soft); font-size: .92rem; }
+  .cond { font-size: .8rem; font-weight: 700; padding: 4px 10px; border-radius: 999px; background: var(--green); color: #fff; }
+  .cond.second { background: var(--tag); color: #1B1A12; }
+  .price { font-weight: 800; font-size: 1.05rem; }
+  .item .btn { justify-content: center; margin-top: auto; font-size: .92rem; padding: 10px 16px; }
+  .note { margin-top: 18px; color: var(--ink-soft); font-size: .92rem; }
+
+  /* Kenapa kami */
+  .why { background: var(--green); color: #F6F2E9; border-radius: 28px; padding: 56px; }
+  .why .section-head p { color: #CFDCD5; }
+  .why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+  .why h3 { font-size: 1.2rem; font-weight: 800; margin-bottom: 8px; }
+  .why p { color: #CFDCD5; font-size: .98rem; }
+  .why .section-head h2 { color: #F6F2E9; }
+
+  /* Kontak */
+  .contact { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+  .contact h2 { font-size: clamp(1.9rem, 4vw, 2.7rem); letter-spacing: -0.03em; font-weight: 800; line-height: 1.1; }
+  .contact-list { list-style: none; display: grid; gap: 18px; }
+  .contact-list li { border-top: 1px solid var(--line); padding-top: 16px; }
+  .contact-list strong { display: block; font-size: .95rem; color: var(--ink-soft); font-weight: 600; margin-bottom: 2px; }
+  .contact-list a, .contact-list span { font-size: 1.15rem; font-weight: 700; text-decoration: none; }
+  .contact-list a:hover { text-decoration: underline; }
+  .wa-cta { background: var(--paper-2); border: 1px solid var(--line); border-radius: 22px; padding: 36px; }
+  .wa-cta p { color: var(--ink-soft); margin: 10px 0 24px; }
+
+  footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--ink-soft); font-size: .92rem; }
+  footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+
+  /* Responsif */
+  @media (max-width: 900px) {
+    .hero { grid-template-columns: 1fr; padding-top: 48px; }
+    .tagcard { max-width: 420px; }
+    .grid { grid-template-columns: repeat(2, 1fr); }
+    .why-grid { grid-template-columns: 1fr; gap: 24px; }
+    .contact { grid-template-columns: 1fr; gap: 32px; }
+    .why { padding: 40px 28px; }
+  }
+  @media (max-width: 640px) {
+    .nav ul { display: none; }
+    .brands { grid-template-columns: 1fr; }
+    .grid { grid-template-columns: 1fr; }
+    section { padding: 64px 0; }
+    .brand-card { padding: 28px; min-height: 0; }
+    .wa-cta { padding: 26px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="#beranda" class="brand" aria-label="Story Phone Tasik, beranda">
+      <span class="brand-mark" aria-hidden="true">S</span>
+      Story Phone Tasik
+    </a>
+    <nav aria-label="Menu utama">
+      <ul>
+        <li><a href="#katalog">Katalog</a></li>
+        <li><a href="#brand">Brand</a></li>
+        <li><a href="#kenapa">Kenapa kami</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+    <a class="btn" href="https://wa.me/6281234567890?text=Halo%20Story%20Phone%20Tasik%2C%20saya%20mau%20tanya%20HP" target="_blank" rel="noopener">Chat WhatsApp</a>
+  </div>
+</header>
+
+<main id="beranda">
+  <div class="wrap hero">
+    <div>
+      <h1>HP yang pas, dengan harga yang jujur.</h1>
+      <p class="lead">Story Phone Tasik melayani jual beli HP Android dan iPhone, baru maupun second, untuk warga Kota Tasikmalaya dan sekitarnya.</p>
+      <div class="actions">
+        <a class="btn" href="#katalog">Lihat katalog</a>
+        <a class="btn ghost" href="#kontak">Kunjungi toko</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>Baru &amp; Second</strong><span>Pilihan kondisi lengkap</span></div>
+        <div><strong>Android &amp; iPhone</strong><span>Berbagai brand dan tipe</span></div>
+        <div><strong>Tukar tambah</strong><span>HP lama bisa jadi potongan</span></div>
+      </div>
+    </div>
+
+    <aside class="tagcard" aria-label="Contoh label harga">
+      <p>Hari ini di toko</p>
+      <h2>Cek stok terbaru lewat WhatsApp</h2>
+      <ul>
+        <li>Android baru <em>bergaransi resmi</em></li>
+        <li>iPhone second <em>cek kondisi lengkap</em></li>
+        <li>Tukar tambah <em>nilai HP lama</em></li>
+      </ul>
+    </aside>
+  </div>
+
+  <section id="brand">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Pilih brand favoritmu.</h2>
+        <p>Kami menjual dua keluarga besar HP. Setiap unit dicek sebelum dipajang, jadi kamu tahu apa yang dibeli.</p>
+      </div>
+      <div class="brands">
+        <article class="brand-card">
+          <h3>Android</h3>
+          <p>Dari yang ramah di kantong sampai flagship untuk kerja dan main game.</p>
+          <div class="chips">
+            <span class="chip">Samsung</span><span class="chip">Xiaomi</span><span class="chip">OPPO</span><span class="chip">vivo</span><span class="chip">Realme</span><span class="chip">Infinix</span>
+          </div>
+          <a href="#katalog">Lihat Android</a>
+        </article>
+        <article class="brand-card">
+          <h3>iPhone</h3>
+          <p>Baru maupun second dengan kondisi yang sudah dicek: baterai, layar, kamera, dan riwayat perbaikan.</p>
+          <div class="chips">
+            <span class="chip">iPhone 11</span><span class="chip">iPhone 12</span><span class="chip">iPhone 13</span><span class="chip">iPhone 14</span><span class="chip">iPhone 15</span>
+          </div>
+          <a href="#katalog">Lihat iPhone</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="katalog" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Katalog pilihan minggu ini.</h2>
+        <p>Harga dan stok bisa berubah. Tanyakan langsung untuk harga terbaru.</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="Filter katalog">
+        <button class="filter" data-filter="all" aria-pressed="true">Semua</button>
+        <button class="filter" data-filter="android" aria-pressed="false">Android</button>
+        <button class="filter" data-filter="iphone" aria-pressed="false">iPhone</button>
+        <button class="filter" data-filter="baru" aria-pressed="false">Baru</button>
+        <button class="filter" data-filter="second" aria-pressed="false">Second</button>
+      </div>
+
+      <div class="grid" id="grid">
+        <article class="item" data-brand="iphone" data-kondisi="second">
+          <div class="shot">Foto produk</div>
+          <div class="meta"><span class="cond second">Second</span><span class="spec">iPhone</span></div>
+          <h3>iPhone 13 128GB</h3>
+          <p class="spec">Kondisi mulus, baterai dicek, fullset.</p>
+          <a class="btn" href="https://wa.me/6281234567890?text=Saya%20tertarik%20iPhone%2013%20128GB%20second" target="_blank" rel="noopener">Tanya stok</a>
+        </article>
+        <article class="item" data-brand="iphone" data-kondisi="baru">
+          <div class="shot">Foto produk</div>
+          <div class="meta"><span class="cond">Baru</span><span class="spec">iPhone</span></div>
+          <h3>iPhone 15 128GB</h3>
+          <p class="spec">Segel resmi, garansi toko.</p>
+          <a class="btn" href="https://wa.me/6281234567890?text=Saya%20tertarik%20iPhone%2015%20128GB%20baru" target="_blank" rel="noopener">Tanya stok</a>
+        </article>
+        <article class="item" data-brand="android" data-kondisi="baru">
+          <div class="shot">Foto produk</div>
+          <div class="meta"><span class="cond">Baru</span><span class="spec">Samsung</span></div>
+          <h3>Samsung Galaxy A-series</h3>
+          <p class="spec">Layar AMOLED, baterai awet, garansi resmi.</p>
+          <a class="btn" href="https://wa.me/6281234567890?text=Saya%20tertarik%20Samsung%20Galaxy%20A%20baru" target="_blank" rel="noopener">Tanya stok</a>
+        </article>
+        <article class="item" data-brand="android" data-kondisi="second">
+          <div class="shot">Foto produk</div>
+          <div class="meta"><span class="cond second">Second</span><span class="spec">Xiaomi</span></div>
+          <h3>Xiaomi Redmi Note second</h3>
+          <p class="spec">Kamera bagus, sudah dicek ulang.</p>
+          <a class="btn" href="https://wa.me/6281234567890?text=Saya%20tertarik%20Xiaomi%20Redmi%20Note%20second" target="_blank" rel="noopener">Tanya stok</a>
+        </article>
+        <article class="item" data-brand="android" data-kondisi="baru">
+          <div class="shot">Foto produk</div>
+          <div class="meta"><span class="cond">Baru</span><span class="spec">OPPO / vivo</span></div>
+          <h3>OPPO &amp; vivo terbaru</h3>
+          <p class="spec">Pilihan tipe sesuai kebutuhan dan budget.</p>
+          <a class="btn" href="https://wa.me/6281234567890?text=Saya%20mau%20tanya%20HP%20OPPO%20atau%20vivo%20baru" target="_blank" rel="noopener">Tanya stok</a>
+        </article>
+        <article class="item" data-brand="iphone" data-kondisi="second">
+          <div class="shot">Foto produk</div>
+          <div class="meta"><span class="cond second">Second</span><span class="spec">iPhone</span></div>
+          <h3>iPhone 12 64GB</h3>
+          <p class="spec">Baterai dicek, kondisi sangat rapi.</p>
+          <a class="btn" href="https://wa.me/6281234567890?text=Saya%20tertarik%20iPhone%2012%2064GB%20second" target="_blank" rel="noopener">Tanya stok</a>
+        </article>
+      </div>
+      <p class="note">Ganti foto dan nama produk dengan stok asli toko Anda. Kartu yang tidak sesuai filter akan otomatis disembunyikan.</p>
+    </div>
+  </section>
+
+  <section id="kenapa" style="padding-top:0">
+    <div class="wrap">
+      <div class="why">
+        <div class="section-head">
+          <h2>Belanja HP di toko yang bisa kamu datangi.</h2>
+          <p>Kami tahu membeli HP itu keputusan besar. Karena itu kami membuatnya sejelas mungkin.</p>
+        </div>
+        <div class="why-grid">
+          <div>
+            <h3>Kondisi dijelaskan apa adanya</h3>
+            <p>Untuk HP second, kami sebutkan kondisi baterai, layar, kamera, dan riwayat perbaikan sebelum kamu memutuskan.</p>
+          </div>
+          <div>
+            <h3>Garansi yang tertulis</h3>
+            <p>Setiap penjualan disertai nota dan keterangan garansi. Syarat dan lama garansi dijelaskan saat transaksi.</p>
+          </div>
+          <div>
+            <h3>Tukar tambah</h3>
+            <p>Punya HP lama? Bawa saja ke toko. Kami taksir nilainya dan bisa langsung dijadikan potongan.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="kontak">
+    <div class="wrap contact">
+      <div>
+        <h2>Mampir atau tanya dulu lewat WhatsApp.</h2>
+        <ul class="contact-list" style="margin-top:32px">
+          <li><strong>Alamat toko</strong><span>Kota Tasikmalaya, Jawa Barat (isi alamat lengkap)</span></li>
+          <li><strong>WhatsApp</strong><a href="https://wa.me/6281234567890" target="_blank" rel="noopener">0812-3456-7890</a></li>
+          <li><strong>Jam buka</strong><span>Senin sampai Sabtu, 09.00 sampai 20.00 WIB</span></li>
+        </ul>
+      </div>
+      <div class="wa-cta">
+        <h2 style="font-size:1.5rem">Butuh HP tertentu?</h2>
+        <p>Kirim tipe, kapasitas, dan budget kamu. Tim kami akan membalas dengan pilihan yang tersedia hari ini.</p>
+        <a class="btn" href="https://wa.me/6281234567890?text=Halo%20Story%20Phone%20Tasik%2C%20saya%20mau%20cari%20HP" target="_blank" rel="noopener">Chat WhatsApp sekarang</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Story Phone Tasik. Kota Tasikmalaya, Jawa Barat.</span>
+    <span>Menjual HP Android &amp; iPhone baru dan second.</span>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    const buttons = document.querySelectorAll('.filter');
+    const items = document.querySelectorAll('#grid .item');
+    buttons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        const f = btn.dataset.filter;
+        buttons.forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+        items.forEach(function (item) {
+          const show = f === 'all' || item.dataset.brand === f || item.dataset.kondisi === f;
+          item.hidden = !show;
+        });
+      });
+    });
+  })();
+</script>
+</body>
+</html>

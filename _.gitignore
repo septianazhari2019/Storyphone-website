@@ -1,0 +1,11 @@
+# Sistem operasi
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Dependensi dan cache (jaga-jaga jika suatu saat ditambahkan)
+node_modules/
+.vercel/
